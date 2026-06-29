@@ -1,0 +1,58 @@
+canonical_identifier: bkk:krp/KR3g0040/WYG/v1
+canonical_location: https://kanripo.org/bkk/KR3g0040/WYG/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 演禽通纂
+  date: '2015-08-24 23:12:58.341807'
+  source:
+    repository: kanripo
+    path: KR3g0040
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR3g0040_000-WYG.yaml, hash: 'sha256:06a1e4e17543c504e2922d2234915af3295ded9532b21494828bc717edd3389f'}
+  - {seq: 1, filename: KR3g0040_001-WYG.yaml, hash: 'sha256:003d012d3b8f085dc2e07ffdf353496103811f98f2ec2cc1e77f756e6924cde7'}
+  - {seq: 2, filename: KR3g0040_002-WYG.yaml, hash: 'sha256:217fee3f411d233fea38aad42baa2ef31c1af6da4259dc78193bbaa4b6358af4'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3g0040_000-WYG.markers.yaml, hash: 'sha256:766f5902fc26e73cc01cdcae1c205e87807c1db8d0eddddff662a19436a5954a'}
+  - {seq: 1, role: markers, filename: assets/KR3g0040_001-WYG.markers.yaml, hash: 'sha256:320a444f426920c3fba7126fdb8fc8e3b39b2125df4fdb077a2ae7d2c1cc622c'}
+  - {seq: 2, role: markers, filename: assets/KR3g0040_002-WYG.markers.yaml, hash: 'sha256:2a28a906cbd793820e6a51e89e9c7a832907961020af87222d63f0166334762b'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3g0040_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 408
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3g0040_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 12187
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3g0040_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 10682
+  label: 卷下
+  type: section
+  level: 1
+hash: sha256:9b15adad329ec6400acf5cd1396540a98fa589d67d4984cc4d14876251f05dd0
